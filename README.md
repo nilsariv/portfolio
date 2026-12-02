@@ -18,3 +18,6 @@ I'm a Business Analytics and Marketing student at the University of Delaware's L
 | Python: 3 |
 | R: 3 |
 | Machine learning: 3 |
+
+# My Projects
+
