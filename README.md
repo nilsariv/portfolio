@@ -19,5 +19,8 @@ I'm a Business Analytics and Marketing student at the University of Delaware's L
 | R: 3 |
 | Machine learning: 3 |
 
-# My Projects
 
+
+# My Projects
+[My first project](projects/project-1.md)
+[My second project](projects/project-2.md)
