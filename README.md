@@ -21,4 +21,5 @@ I'm a Business Analytics and Marketing student at the University of Delaware's L
 
 
 [My first project](projects/project-1.md.)
+[My second project](projects/project-2.md)
 
