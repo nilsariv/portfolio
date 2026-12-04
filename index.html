@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nilsa Rivera | Business Analytics Portfolio</title>
+<meta name="description" content="Portfolio of Nilsa Rivera, Business Analytics and Marketing student at the University of Delaware seeking a data analyst role.">
+<!-- NOTE: Project cards are matched in résumé order: project-1 = Congregation Beth Emeth IMC project, project-2 = Target product development project. Swap the two links if needed. -->
+<style>
+  :root {
+    --bg: #f5f7fa;
+    --surface: #ffffff;
+    --text: #1f2a37;
+    --muted: #5b6776;
+    --primary: #1f4e79;
+    --primary-dark: #163a5a;
+    --accent: #2a9d8f;
+    --tag-bg: #e6f0f8;
+    --border: #e2e8ef;
+    --shadow: 0 2px 10px rgba(31, 78, 121, 0.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  a { color: var(--primary); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+  header {
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+    color: #fff;
+    padding: 56px 0;
+  }
+  .hero { display: flex; align-items: center; gap: 36px; }
+  .hero img {
+    width: 170px; height: 170px; border-radius: 50%;
+    object-fit: cover; object-position: center top;
+    border: 4px solid rgba(255, 255, 255, 0.85);
+    flex-shrink: 0; background: #cbd5e1;
+  }
+  .hero h1 { font-size: 2.4rem; line-height: 1.2; margin-bottom: 8px; }
+  .hero p { font-size: 1.1rem; opacity: 0.95; max-width: 540px; }
+
+  section { padding: 44px 0 0; }
+  section:last-of-type { padding-bottom: 56px; }
+  h2 {
+    font-size: 1.5rem; color: var(--primary);
+    margin-bottom: 18px; padding-bottom: 8px;
+    border-bottom: 3px solid var(--accent); display: inline-block;
+  }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 22px 24px; box-shadow: var(--shadow);
+  }
+  .card + .card { margin-top: 18px; }
+
+  .item-head {
+    display: flex; justify-content: space-between;
+    flex-wrap: wrap; gap: 4px 16px; margin-bottom: 4px;
+  }
+  .item-head h3 { font-size: 1.1rem; }
+  .date { color: var(--muted); font-size: 0.92rem; }
+  .org { color: var(--muted); font-size: 0.95rem; margin-bottom: 10px; }
+  .card ul { padding-left: 20px; }
+  .card li { margin-bottom: 6px; }
+
+  .skill-group + .skill-group { margin-top: 18px; }
+  .skill-group h3 { font-size: 1rem; margin-bottom: 8px; color: var(--muted); }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
+  .tags li {
+    background: var(--tag-bg); color: var(--primary-dark);
+    padding: 6px 14px; border-radius: 999px;
+    font-size: 0.92rem; font-weight: 500; margin: 0;
+  }
+
+  .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .project {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--surface); border: 1px solid var(--border);
+    border-top: 4px solid var(--accent); border-radius: 12px;
+    padding: 22px 24px; box-shadow: var(--shadow);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .project:hover, .project:focus-visible {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(31, 78, 121, 0.15);
+  }
+  .project h3 { color: var(--primary); font-size: 1.1rem; margin-bottom: 8px; }
+  .project p { color: var(--muted); font-size: 0.97rem; margin-bottom: 12px; }
+  .project span { color: var(--accent); font-weight: 600; font-size: 0.95rem; }
+
+  .btn {
+    display: inline-block; background: var(--primary); color: #fff;
+    text-decoration: none; padding: 12px 24px; border-radius: 8px; font-weight: 600;
+  }
+  .btn:hover, .btn:focus-visible { background: var(--primary-dark); }
+
+  footer {
+    text-align: center; color: var(--muted); font-size: 0.88rem;
+    padding: 24px 20px; border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 700px) {
+    header { padding: 40px 0; }
+    .hero { flex-direction: column; text-align: center; gap: 22px; }
+    .hero img { width: 140px; height: 140px; }
+    .hero h1 { font-size: 1.9rem; }
+    .projects { grid-template-columns: 1fr; }
+    .card, .project { padding: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hero">
+    <img src="https://github.com/user-attachments/assets/0163a112-8606-42f0-a84e-b6ac3b840aa2" alt="Portrait of Nilsa Rivera">
+    <div>
+      <h1>Nilsa Rivera</h1>
+      <p>Business Analytics student turning data into clear dashboards and insights.</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>I am a Business Analytics and Marketing student at the University of Delaware's Lerner College of Business and Economics, in the 4+1 program toward a Master of Science in Business Analytics and Information Systems. I build Power BI dashboards and Excel reporting tools that turn customer service data into actionable recommendations. I also bring marketing research and digital marketing experience, and I speak English and Spanish.</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="card">
+      <div class="item-head">
+        <h3>PHI Performance Consulting and Enhancement Intern</h3>
+        <span class="date">June 2026 – August 2026</span>
+      </div>
+      <p class="org">Exelon · Carney's Point, NJ</p>
+      <ul>
+        <li>Analyzed over 300 customer service performance reports to identify operational gaps and recommend process improvements that enhanced the customer experience.</li>
+        <li>Developed interactive Power BI dashboards and Excel-based reporting tools to track quality metrics, monitor live call chat, and support data-driven decisions.</li>
+        <li>Gave leadership insights that streamlined workflows and reduced reporting time by 40%.</li>
+        <li>Collaborate with team members and attend team meetings to share progress on Power BI dashboard work.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="item-head">
+        <h3>PHI Performance Consulting and Enhancement Intern</h3>
+        <span class="date">June 2025 – August 2025</span>
+      </div>
+      <p class="org">Exelon · Carney's Point, NJ</p>
+      <ul>
+        <li>Identified communication gaps between current and desired Customer Service Representative (CSR) performance.</li>
+        <li>Developed tailored strategies to improve productivity, including new communication tools with infographics that are easy for all employees to access.</li>
+        <li>Collaborated with team members to organize and develop concepts for closing the communication gaps.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="item-head">
+        <h3>Social Media Ambassador</h3>
+        <span class="date">January 2026 – March 2026</span>
+      </div>
+      <p class="org">Nanticoke River Watershed Conservancy · DoMore24DE · Newark, DE</p>
+      <ul>
+        <li>Created branded social media graphics, captions, and promotional materials for the DoMore24DE fundraising campaign.</li>
+        <li>Generated approximately 2,374 views and reached 654 unique accounts, with 58% of engagement from non-followers, expanding the organization's audience.</li>
+        <li>Supported a campaign that exceeded its donation goal and raised community awareness through digital marketing.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <div class="item-head">
+        <h3>University of Delaware</h3>
+        <span class="date">Newark, DE</span>
+      </div>
+      <p class="org">Lerner College of Business and Economics · Cumulative GPA: 3.5/4.0</p>
+      <ul>
+        <li>Bachelor of Science in Business Analytics and Marketing — May 2027</li>
+        <li>Master of Science in Business Analytics and Information Systems (4+1 Program) — May 2028</li>
+        <li><strong>Relevant coursework:</strong> Decision Analytics and Visualization, Database Management, Fundamentals of Business Analytics, Marketing Research, Oral Communication Consultant Course</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+      <div class="skill-group">
+        <h3>Analytics &amp; Programming</h3>
+        <ul class="tags">
+          <li>R</li><li>SQL</li><li>Python</li><li>Tableau</li><li>Power BI</li><li>Visual Studio Code</li><li>Excel</li><li>Microsoft Office</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Marketing &amp; Digital Tools</h3>
+        <ul class="tags">
+          <li>Canva</li><li>Adobe Suite (Photoshop)</li><li>Instagram</li><li>Facebook</li><li>TikTok</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Languages</h3>
+        <ul class="tags">
+          <li>English</li><li>Spanish</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <a class="project" href="projects/project-1.html">
+        <h3>Integrated Marketing Communications Project for Congregation Beth Emeth</h3>
+        <p>Built a multi-channel media strategy across Instagram, YouTube, email, and print within a $3,533 budget, with KPIs tracked through Google Analytics.</p>
+        <span>View project →</span>
+      </a>
+      <a class="project" href="projects/project-2.html">
+        <h3>Target Energy Efficient New Product Development</h3>
+        <p>Led market research and strategy for sustainable, rechargeable kitchen appliances aimed at price-sensitive consumers.</p>
+        <span>View project →</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p style="margin-bottom:16px;">I'm looking for a data analyst role. Let's connect on LinkedIn.</p>
+      <a class="btn" href="https://www.linkedin.com/in/nilsarivera" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>© Nilsa Rivera</footer>
+
+</body>
+</html>
