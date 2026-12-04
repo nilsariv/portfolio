@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nilsa Rivera | Business Analytics Portfolio</title>
 <meta name="description" content="Portfolio of Nilsa Rivera, Business Analytics and Marketing student at the University of Delaware seeking a data analyst role.">
-<!-- NOTE: Project cards are matched in résumé order: project-1 = Congregation Beth Emeth IMC project, project-2 = Target product development project. Swap the two links if needed. -->
 <style>
   :root {
     --bg: #f5f7fa;
@@ -71,6 +70,7 @@
   .skill-group + .skill-group { margin-top: 18px; }
   .skill-group h3 { font-size: 1rem; margin-bottom: 8px; color: var(--muted); }
   .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
+  .card .tags { padding-left: 0; }
   .tags li {
     background: var(--tag-bg); color: var(--primary-dark);
     padding: 6px 14px; border-radius: 999px;
@@ -79,7 +79,8 @@
 
   .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
   .project {
-    display: block; text-decoration: none; color: inherit;
+    display: flex; flex-direction: column;
+    text-decoration: none; color: inherit;
     background: var(--surface); border: 1px solid var(--border);
     border-top: 4px solid var(--accent); border-radius: 12px;
     padding: 22px 24px; box-shadow: var(--shadow);
@@ -91,7 +92,9 @@
   }
   .project h3 { color: var(--primary); font-size: 1.1rem; margin-bottom: 8px; }
   .project p { color: var(--muted); font-size: 0.97rem; margin-bottom: 12px; }
-  .project span { color: var(--accent); font-weight: 600; font-size: 0.95rem; }
+  .project .tags { margin-bottom: 14px; }
+  .project .tags li { padding: 4px 12px; font-size: 0.85rem; }
+  .project .more { color: var(--accent); font-weight: 600; font-size: 0.95rem; margin-top: auto; }
 
   .btn {
     display: inline-block; background: var(--primary); color: #fff;
@@ -223,14 +226,20 @@
     <h2>My Projects</h2>
     <div class="projects">
       <a class="project" href="projects/project-1.html">
-        <h3>Integrated Marketing Communications Project for Congregation Beth Emeth</h3>
-        <p>Built a multi-channel media strategy across Instagram, YouTube, email, and print within a $3,533 budget, with KPIs tracked through Google Analytics.</p>
-        <span>View project →</span>
+        <h3>Predicting Which Customers Will Leave</h3>
+        <p>Trained a decision tree in Python to identify which SignalBay Wireless customers are likely to cancel.</p>
+        <ul class="tags">
+          <li>Python</li><li>pandas</li><li>scikit-learn</li>
+        </ul>
+        <span class="more">View project →</span>
       </a>
       <a class="project" href="projects/project-2.html">
-        <h3>Target Energy Efficient New Product Development</h3>
-        <p>Led market research and strategy for sustainable, rechargeable kitchen appliances aimed at price-sensitive consumers.</p>
-        <span>View project →</span>
+        <h3>Can a Team of Trees Beat One Tree?</h3>
+        <p>Trained a random forest to predict customer churn more accurately than a single decision tree.</p>
+        <ul class="tags">
+          <li>Python</li><li>scikit-learn (RandomForestClassifier)</li>
+        </ul>
+        <span class="more">View project →</span>
       </a>
     </div>
   </section>
