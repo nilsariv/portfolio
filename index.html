@@ -56,6 +56,7 @@
     border-radius: 12px; padding: 22px 24px; box-shadow: var(--shadow);
   }
   .card + .card { margin-top: 18px; }
+  .card p + p { margin-top: 14px; }
 
   .item-head {
     display: flex; justify-content: space-between;
@@ -77,6 +78,11 @@
     font-size: 0.92rem; font-weight: 500; margin: 0;
   }
 
+  .project-group + .project-group { margin-top: 32px; }
+  .project-group > h3 {
+    font-size: 1.15rem; color: var(--muted);
+    margin-bottom: 14px; font-weight: 600;
+  }
   .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
   .project {
     display: flex; flex-direction: column;
@@ -134,8 +140,10 @@
   <section id="about">
     <h2>About Me</h2>
     <div class="card">
-      <p>I am a current senior studying Business Analytics and Marketing at the University of Delaware's Lerner College of Business and Economics. Studying both fields lets me connect what the data says with what customers actually need, and use analytics to make marketing decisions clearer and more measurable.</p>
+      <p>I'm a Business Analytics and Marketing student at the University of Delaware, in the 4+1 program toward a Master of Science in Business Analytics and Information Systems. Studying both fields lets me connect what the data says with what customers actually need, and use analytics to make marketing decisions clearer and more measurable.</p>
       <p>When I take on a business problem, idea or project, I start with a clear business question. Then I gather the right data or research, choose the tools that fit, and turn what I find into a recommendation people can act on. I also collaborate with teammates and share my progress along the way, so the insights I deliver are clear and useful.</p>
+    </div>
+  </section>
 
   <section id="experience">
     <h2>Experience</h2>
@@ -223,23 +231,49 @@
 
   <section id="projects">
     <h2>My Projects</h2>
-    <div class="projects">
-      <a class="project" href="projects/project-1.html">
-        <h3>Predicting Which Customers Will Leave</h3>
-        <p>Trained a decision tree in Python to identify which SignalBay Wireless customers are likely to cancel.</p>
-        <ul class="tags">
-          <li>Python</li><li>pandas</li><li>scikit-learn</li>
-        </ul>
-        <span class="more">View project →</span>
-      </a>
-      <a class="project" href="projects/project-2.html">
-        <h3>Can a Team of Trees Beat One Tree?</h3>
-        <p>Trained a random forest to predict customer churn more accurately than a single decision tree.</p>
-        <ul class="tags">
-          <li>Python</li><li>scikit-learn (RandomForestClassifier)</li>
-        </ul>
-        <span class="more">View project →</span>
-      </a>
+
+    <div class="project-group">
+      <h3>Analytics Projects</h3>
+      <div class="projects">
+        <a class="project" href="projects/project-1.html">
+          <h3>Predicting Which Customers Will Leave</h3>
+          <p>Trained a decision tree in Python to identify which SignalBay Wireless customers are likely to cancel.</p>
+          <ul class="tags">
+            <li>Python</li><li>pandas</li><li>scikit-learn</li>
+          </ul>
+          <span class="more">View project →</span>
+        </a>
+        <a class="project" href="projects/project-2.html">
+          <h3>Can a Team of Trees Beat One Tree?</h3>
+          <p>Trained a random forest to predict customer churn more accurately than a single decision tree.</p>
+          <ul class="tags">
+            <li>Python</li><li>scikit-learn (RandomForestClassifier)</li>
+          </ul>
+          <span class="more">View project →</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="project-group">
+      <h3>Marketing Capstone Projects</h3>
+      <div class="projects">
+        <a class="project" href="projects/project-3.html">
+          <h3>On the Dough: Launching a Shelf-Stable Filled Pancake Brand</h3>
+          <p>Marketing Strategy Capstone team project: created a filled pancake brand with three products, backed by a consumer survey and break-even analysis.</p>
+          <ul class="tags">
+            <li>Consumer survey</li><li>Break-even analysis</li><li>Pricing strategy</li>
+          </ul>
+          <span class="more">View project →</span>
+        </a>
+        <a class="project" href="projects/project-4.html">
+          <h3>Days of Knights: Marketing Recommendations for a Newark Game Store</h3>
+          <p>Team business plan with a $5,000 budget; I recommended a partial store redesign to lift impulse sales and foot traffic.</p>
+          <ul class="tags">
+            <li>Option comparison</li><li>Retail research</li><li>Budgeting</li>
+          </ul>
+          <span class="more">View project →</span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -254,6 +288,9 @@
 </main>
 
 <footer>© Nilsa Rivera</footer>
+
+</body>
+</html>
 
 </body>
 </html>
